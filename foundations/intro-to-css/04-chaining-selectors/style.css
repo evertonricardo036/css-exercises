@@ -1,1 +1,11 @@
-/* Add CSS Styling */
+/* Imagem proporcional: 300px de largura, altura automática */
+.avatar.proportioned {
+    width: 300px;
+    height: auto;
+}
+
+/* Imagem distorcida: 200px de largura, 400px de altura */
+.avatar.distorted {
+    width: 200px;
+    height: 400px;
+}

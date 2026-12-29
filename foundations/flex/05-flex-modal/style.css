@@ -38,7 +38,7 @@ body {
 .close-button {
   background: #eee;
   border-radius: 50%;
-  color: #888;
+  color: #333;
   font-weight: 400;
   font-size: 16px;
   height: 24px;
@@ -66,4 +66,41 @@ button.cancel {
   background: white;
   border: 1px solid #ddd;
   color: royalblue;
+}
+
+.modal {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.close-button {
+  background-color:#eee;
+  border-radius: 50%;
+  color: #333;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
 }
